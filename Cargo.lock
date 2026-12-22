@@ -95,7 +95,7 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 [[package]]
 name = "zbridge"
 version = "0.1.0"
-source = "git+https://github.com/LIghtJUNction/zbridge.git#1cfeb5b1f11c26c35cf7456c9b8b60d1f2d5d8de"
+source = "git+https://github.com/LIghtJUNction/zbridge.git#f1a4ab55c389d019f0c10fed9cc5598ae92c465d"
 dependencies = [
  "serde",
  "serde_json",
